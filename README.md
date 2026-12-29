@@ -10,4 +10,6 @@
 [Общий план развития FTR-REF-PLAN-001](MASTER_PLAN.md) · [Реестр проектов A0](classes/A0-Executor/projects/README.md) · [Проект № 1: FATHER Smart Home Control](classes/A0-Executor/projects/PRJ-A0-001-Smart-Home-Control/PROJECT_PASSPORT.md)
 
 ## Инженерный цикл
-[SA → ARCH → SA → ТЗ исполнителям (FTR-ENG-LOOP-001)](standards/FTR-ENG-LOOP-001.md) — проект сквозного процесса с общими AP/SEC, обратной связью и независимыми испытаниями.
+[PM → BA → SA → ARCH → SA → ТЗ исполнителям (FTR-ENG-LOOP-001)](standards/FTR-ENG-LOOP-001.md) — проект сквозного процесса с общими AP/SEC, обратной связью и независимыми испытаниями.
+
+[Реестр и паспорта профессиональных ролей FATHER](standards/role-passports/README.md) — зона ответственности, входные/выходные документы, обязательная наполненность и квалификация.
