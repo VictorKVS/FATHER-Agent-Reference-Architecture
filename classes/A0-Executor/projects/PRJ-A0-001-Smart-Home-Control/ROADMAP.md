@@ -21,3 +21,6 @@ D0 дополнен предварительным бизнес-анализом
 
 ### Дополнение системного анализа, 29.12.2026
 До передачи архитектору согласовать [18 свойств A0](system-analysis/AGENT_PROPERTY_PROFILE.md), [15 групп ASB](system-analysis/ASB_REQUIREMENTS.md), профиль применимости, критерии и [RTM](system-analysis/ASB_RTM.csv). M1 остаётся локальной симуляцией; измерения и независимая квалификация POLYGON ещё не выполнены.
+
+### Обязательная обратная передача перед G2
+[Цикл FATHER](../../../../standards/FTR-ENG-LOOP-001.md): SA-1 → ARCH → SA-2 → G2 → выполнение. [33 карточки передачи](system-analysis/HANDOFF_BLOCK_ALBUM.md), [матрица](system-analysis/HANDOFF_MATRIX.csv), [шаблон выдачи ТЗ](system-analysis/WORK_ORDER_TEMPLATE.md). Сейчас ARCH OPEN, SA-2 WAIT_ARCH; отдельные ТЗ ещё не выданы. При изменении требований/архитектуры действует обратный маршрут, не обход G2.

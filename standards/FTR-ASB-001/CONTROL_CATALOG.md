@@ -33,3 +33,6 @@
 Каталог является собственной систематизацией FATHER, а не утверждением о взаимно-однозначном соответствии перечисленным документам. Нормативную применимость и полноту устанавливает профиль объекта.
 
 Первый профиль: [PRJ-A0-001](../../classes/A0-Executor/projects/PRJ-A0-001-Smart-Home-Control/system-analysis/AGENT_PROPERTY_PROFILE.md), [ASB-требования](../../classes/A0-Executor/projects/PRJ-A0-001-Smart-Home-Control/system-analysis/ASB_REQUIREMENTS.md).
+
+## Передача между ролями
+[Цикл FTR-ENG-LOOP-001](../FTR-ENG-LOOP-001.md): каждый SEC сохраняет ID в моделях аналитика, архитектурных ответах и заданиях исполнителям. Архитектор возвращает решение SA-2 перед выдачей ТЗ.

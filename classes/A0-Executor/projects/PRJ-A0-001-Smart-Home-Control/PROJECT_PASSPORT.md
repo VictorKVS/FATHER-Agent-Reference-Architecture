@@ -85,3 +85,6 @@ HOME-BA-001–003: контекст и AS-IS/TO-BE, 6 функциональны
 
 ## Свойства и защита агента
 [Паспорт свойств](system-analysis/AGENT_PROPERTY_PROFILE.md) (18 свойств) · [Требования ASB](system-analysis/ASB_REQUIREMENTS.md) (15 групп) · [ASB RTM](system-analysis/ASB_RTM.csv). Это пакет системного аналитика, не архитектурное решение. Все ASB-AT NOT_RUN.
+
+## Сквозная передача системного анализа
+[Альбом блоков SA-1 / ARCH / SA-2](system-analysis/HANDOFF_BLOCK_ALBUM.md) · [Матрица 33 свойств](system-analysis/HANDOFF_MATRIX.csv) · [Формирование ТЗ](system-analysis/WORK_ORDER_TEMPLATE.md). Архитектор возвращает проект системному аналитику; аналитик декомпозирует согласованное решение для восьми исполнителей P08. Допуск владельца G2 обязателен.
