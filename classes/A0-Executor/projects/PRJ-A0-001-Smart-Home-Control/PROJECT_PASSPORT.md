@@ -82,3 +82,6 @@ HOME-BA-001–003: контекст и AS-IS/TO-BE, 6 функциональны
 
 ## 11. Системный анализ
 [HOME-SA-001 — системные требования](system-analysis/SYSTEM_REQUIREMENTS.md) · [Спецификации 19 процессов](system-analysis/PROCESS_SPECIFICATIONS.md) · [Логические контракты и состояния](system-analysis/DATA_STATE_CONTRACTS.md) · [Приёмочные испытания](system-analysis/ACCEPTANCE_CASES.md) · [RTM](system-analysis/RTM.csv). Предварительно 38 FR, 12 NFR, 50 проверок; M1 — подмножество полного проекта. Архитектурные компоненты TBD, G1/G2 открыты, NOT_RUN. Не считать согласованной архитектурой.
+
+## Свойства и защита агента
+[Паспорт свойств](system-analysis/AGENT_PROPERTY_PROFILE.md) (18 свойств) · [Требования ASB](system-analysis/ASB_REQUIREMENTS.md) (15 групп) · [ASB RTM](system-analysis/ASB_RTM.csv). Это пакет системного аналитика, не архитектурное решение. Все ASB-AT NOT_RUN.
